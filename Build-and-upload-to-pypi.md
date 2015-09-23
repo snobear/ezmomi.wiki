@@ -1,4 +1,4 @@
-Checkout from GitHub
+### Checkout from GitHub
 
 ```
 git clone git@github.com:snobear/ezmomi.git
@@ -8,7 +8,7 @@ pip install -r requirements.txt
 export PYTHONPATH=$PWD:$PYTHONPATH
 ```
 
-Create ~/.pypirc with pypi credentials:
+### Create ~/.pypirc with pypi credentials:
 
 ```
 [distutils]
@@ -22,7 +22,7 @@ password:secret
 
 Update the version number in setup.py.
 
-Build and upload
+### Build and upload
 
 ```
 python setup.py sdist
