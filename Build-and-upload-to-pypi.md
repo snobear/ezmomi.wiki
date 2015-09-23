@@ -20,9 +20,10 @@ username:myusername
 password:secret
 ```
 
-Update the version number in setup.py.
 
 ### Build and upload
+
+First update the version number in setup.py.
 
 ```
 python setup.py sdist
