@@ -20,6 +20,9 @@ username:myusername
 password:secret
 ```
 
+```
+python setup.py register -r pypi
+```
 
 ### Build and upload
 
@@ -27,6 +30,5 @@ First update the version number in setup.py.
 
 ```
 python setup.py sdist
-python setup.py register -r pypi
 python setup.py sdist upload -r pypi
 ```
