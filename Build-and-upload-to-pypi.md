@@ -26,7 +26,7 @@ python setup.py register -r pypi
 
 ### Build and upload
 
-First update the version number in setup.py.
+First update the version number in `ezmomi/version.py`.
 
 ```
 python setup.py sdist
